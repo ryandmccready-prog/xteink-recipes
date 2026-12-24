@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:xteink-recipes</id>
 <title>Recipes</title>
-<updated>2026-12-24T16:50:12Z</updated>
+<updated>2026-12-24T19:28:30Z</updated>
 <author><name>Recipes</name></author>
 <link rel="self" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+<title>Cinnamon-Sugar Focaccia</title>
+<id>urn:xteink-recipes:cinnamon-sugar-focaccia</id>
+<updated>2026-12-24T19:28:30Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/cinnamon-sugar-focaccia.epub" type="application/epub+zip"/>
+</entry>
 <entry>
 <title>Cincinnati Chili 1x</title>
 <id>urn:xteink-recipes:cincinnati-chili</id>
