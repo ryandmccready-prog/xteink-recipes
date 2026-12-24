@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:xteink-recipes</id>
 <title>Recipes</title>
-<updated>2026-12-24T19:55:28Z</updated>
+<updated>2026-12-24T20:12:23Z</updated>
 <author><name>Recipes</name></author>
 <link rel="self" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+<title>Overnight Berry Jam Focaccia</title>
+<id>urn:xteink-recipes:overnight-berry-jam-focaccia</id>
+<updated>2026-12-24T20:12:23Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/overnight-berry-jam-focaccia.epub" type="application/epub+zip"/>
+</entry>
 <entry>
 <title>Same-Day Focaccia</title>
 <id>urn:xteink-recipes:same-day-focaccia</id>
