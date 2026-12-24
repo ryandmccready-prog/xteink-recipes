@@ -1,0 +1,60 @@
+{
+  "title": "Test Pancakes",
+  "added": "2026-12-24T03:33:49Z",
+  "steps": [
+    [
+      "Mix the dry",
+      [
+        "190 g all-purpose flour",
+        "25 g sugar",
+        "10 g baking powder",
+        "3 g salt"
+      ],
+      [
+        "Whisk together in a big bowl."
+      ]
+    ],
+    [
+      "Mix the wet",
+      [
+        "300 g milk",
+        "50 g egg (1 large)",
+        "40 g melted butter"
+      ],
+      [
+        "Whisk in a second bowl."
+      ]
+    ],
+    [
+      "Combine",
+      [],
+      [
+        "Pour wet into dry. Stir until just combined. Lumps are fine. Rest 5 minutes."
+      ]
+    ],
+    [
+      "Cook",
+      [
+        "Butter for the pan"
+      ],
+      [
+        "Medium heat, about 60 g batter each. Flip when bubbles pop and stay open, about 2 minutes. Cook 1 to 2 minutes more."
+      ]
+    ]
+  ],
+  "ingredients": [
+    [
+      "",
+      [
+        "190 g all-purpose flour",
+        "25 g sugar",
+        "10 g baking powder",
+        "3 g salt",
+        "300 g milk",
+        "50 g egg (1 large)",
+        "40 g melted butter",
+        "Butter for the pan"
+      ]
+    ]
+  ]
+}
