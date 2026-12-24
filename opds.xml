@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:xteink-recipes</id>
 <title>Recipes</title>
-<updated>2026-12-24T04:08:00Z</updated>
+<updated>2026-12-24T16:45:07Z</updated>
 <author><name>Recipes</name></author>
 <link rel="self" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+<title>One-Pot Beef Orzo</title>
+<id>urn:xteink-recipes:one-pot-beef-orzo</id>
+<updated>2026-12-24T16:45:07Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/one-pot-beef-orzo.epub" type="application/epub+zip"/>
+</entry>
 <entry>
 <title>Maple Glazed Banana Bread</title>
 <id>urn:xteink-recipes:maple-glazed-banana-bread</id>

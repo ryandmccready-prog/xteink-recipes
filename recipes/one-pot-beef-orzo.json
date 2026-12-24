@@ -1,0 +1,75 @@
+{
+  "title": "One-Pot Beef Orzo",
+  "added": "2026-12-24T16:45:07Z",
+  "glance": [
+    "One pot, plus a blender",
+    "Simmer: 15 to 20 min",
+    "Start to finish: about 50 min with chopping (estimate)"
+  ],
+  "heads_up": [
+    "Chop the onion, garlic and spinach before you start.",
+    "You need a blender for the cottage cheese. Blend it while the orzo simmers.",
+    "The simmer isn't hands-off. Stir often or the orzo sticks.",
+    "Turn the heat to low before any cheese goes in, so the sauce doesn't separate.",
+    "Broth is used twice: 480 g in the pot, 30 g in the blender."
+  ],
+  "plan": [
+    "0:00 Chop and measure",
+    "0:10 Cook the onion",
+    "0:15 Brown the beef",
+    "0:25 Tomato paste, then sauce, orzo and broth",
+    "0:30 Simmer, and blend the cottage cheese",
+    "0:50 Cheese and spinach, then eat"
+  ],
+  "plan_note": "The original only gives times for the tomato paste and the simmer. The rest are estimates.",
+  "gear": ["Large pot", "Blender", "Grater"],
+  "ingredients": [
+    ["", [
+      "14 g olive oil (1 Tbsp)",
+      "110 g onion, diced (1 small)",
+      "454 g ground beef",
+      "12 g garlic, minced (4 cloves)",
+      "32 g tomato paste (2 Tbsp)",
+      "425 g tomato sauce (one 15 oz can)",
+      "170 g dry orzo",
+      "480 g beef broth, for the pot",
+      "30 g beef broth, for blending (a splash)",
+      "113 g cottage cheese",
+      "50 g parmesan, freshly grated",
+      "40 g spinach, chopped (a big handful)"
+    ]],
+    ["To taste", [
+      "Salt",
+      "Pepper",
+      "Garlic powder",
+      "Onion powder",
+      "Italian seasoning",
+      "Red chili flakes",
+      "Extra parmesan, for topping"
+    ]]
+  ],
+  "steps": [
+    ["Cook the onion", ["14 g olive oil (1 Tbsp)", "110 g onion, diced (1 small)"],
+      ["Heat the oil in a large pot over medium. Cook the onion until soft."]],
+    ["Add the seasonings", ["Salt", "Pepper", "Garlic powder", "Onion powder", "Italian seasoning", "Red chili flakes"],
+      ["Stir into the onion, all to taste."]],
+    ["Brown the beef", ["454 g ground beef", "12 g garlic, minced (4 cloves)"],
+      ["Break up the meat as it cooks. It's ready when it's browned with no pink left."]],
+    ["Toast the tomato paste", ["32 g tomato paste (2 Tbsp)"],
+      ["Stir in and cook 1 to 2 minutes."]],
+    ["Simmer the orzo", ["425 g tomato sauce (one 15 oz can)", "170 g dry orzo", "480 g beef broth, for the pot"],
+      ["Bring to a boil, then lower the heat.", "Simmer 15 to 20 minutes, until the orzo is tender. Stir often so it doesn't stick.", "Do the next step while this simmers."]],
+    ["Blend the cottage cheese", ["113 g cottage cheese", "30 g beef broth, for blending (a splash)"],
+      ["Blend until smooth. Keep stirring the pot in between."]],
+    ["Add the parmesan", ["50 g parmesan, freshly grated"],
+      ["Turn the heat to low, then stir it in."]],
+    ["Add the cottage cheese", [],
+      ["Pour in the blended cottage cheese from step 6 slowly, stirring the whole time so it doesn't separate."]],
+    ["Finish", ["40 g spinach, chopped (a big handful)", "Extra parmesan, for topping"],
+      ["Stir in the spinach until wilted. Top with parmesan and serve."]]
+  ],
+  "notes": [
+    "Gram amounts are converted from the original cups, spoons and counts. Onion, spinach and the splash of broth are approximate.",
+    "Adapted from Cookingwithcar on TikTok."
+  ]
+}
