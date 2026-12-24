@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
+<id>urn:xteink-recipes</id>
+<title>Recipes</title>
+<updated>2026-12-24T03:33:49Z</updated>
+<author><name>Recipes</name></author>
+<link rel="self" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<link rel="start" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+<title>Test Pancakes</title>
+<id>urn:xteink-recipes:test-pancakes</id>
+<updated>2026-12-24T03:33:49Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/test-pancakes.epub" type="application/epub+zip"/>
+</entry>
+</feed>
