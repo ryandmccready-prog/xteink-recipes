@@ -3,13 +3,14 @@
   "added": "2026-12-24T21:01:36Z",
   "glance": [
     "Makes one 9x13 pan, about 12 pieces",
-    "Tonight: about 3 to 3.5 hours, mostly resting",
-    "Fridge: up to 12 hours",
-    "Tomorrow: about 2 to 4 hours",
+    "Tonight: about 2 hours, 3:35 to 5:30",
+    "Fridge: about 13 hours",
+    "Tomorrow: out at 6:30, eat at 10:00",
     "Oven: 425°F, middle rack"
   ],
   "heads_up": [
-    "For 10:00 breakfast: into the fridge after 6:30 tonight, out at 6:30 tomorrow.",
+    "Into the fridge at 5:30 tonight, out at 6:30 tomorrow, for 10:00 breakfast.",
+    "The first rise is short, so the dough may not double. It keeps rising in the fridge.",
     "It needs 1 to 3 hours on the counter after the fridge, before it bakes.",
     "Bananas must be very ripe. If yellow, bake them unpeeled at 300°F for 20 to 40 min until black, then cool fully. Hot banana can kill the yeast.",
     "The dough is very wet. That's normal.",
@@ -18,13 +19,14 @@
   ],
   "plan": [
     "TONIGHT",
-    "0:00 Mash and mix, rest 30 min",
-    "0:40 Fold, rest 30 min",
-    "1:10 Fold, rest 30 min",
-    "1:40 Fold, first rise",
-    "2:30 Make the filling",
-    "2:45 Fill and fold",
-    "3:00 Into the fridge",
+    "3:35 Mash and mix",
+    "3:45 Rest 15 min",
+    "4:00 Fold",
+    "4:15 Fold",
+    "4:30 Fold, first rise",
+    "5:00 Make the filling, let it cool",
+    "5:15 Fill and fold in the pan",
+    "5:30 Into the fridge",
     "TOMORROW",
     "6:30 Out of the fridge",
     "8:30 Oven on, make the topping",
@@ -33,7 +35,7 @@
     "9:30 Cool",
     "9:50 Glaze and cut"
   ],
-  "plan_note": "Tonight assumes a 1 hour rise. It can take 30 min longer. Tomorrow is set for 10:00 breakfast.",
+  "plan_note": "If the dough has barely moved by 5:15, give it 20 to 30 min more.",
   "gear": [
     "9x13 metal pan",
     "Parchment",
@@ -112,7 +114,7 @@
         "9 g fine sea salt"
       ],
       [
-        "Stir until no dry flour is left. Cover and rest 30 minutes."
+        "Stir until no dry flour is left. Cover and rest 15 minutes, until 4:00."
       ]
     ],
     [
@@ -120,14 +122,15 @@
       [],
       [
         "With a wet hand, lift an edge, stretch it up and fold it over the middle. Go around the bowl.",
-        "Do 3 rounds, with 30 minutes of covered rest between them."
+        "Do 3 rounds, at 4:00, 4:15 and 4:30. Keep it covered in between."
       ]
     ],
     [
       "Tonight: First rise",
       [],
       [
-        "Cover for 1 to 1.5 hours, until doubled and jiggly."
+        "Cover until about 5:15. It should look puffier and a bit bubbly. It doesn't have to double.",
+        "If it has barely moved, give it 20 to 30 minutes more."
       ]
     ],
     [
@@ -139,8 +142,8 @@
         "0.5 g flaky sea salt (a pinch)"
       ],
       [
-        "Start near the end of the rise.",
-        "Melt the butter, whisk in the rest, and let it cool."
+        "Start at about 5:00, while the dough rises.",
+        "Melt the butter and whisk in the rest. Cool until thick but still spreadable."
       ]
     ],
     [
@@ -149,7 +152,7 @@
         "40 g olive oil, for the pan (3 Tbsp)"
       ],
       [
-        "Line the pan with parchment, then coat it with the oil."
+        "Line the 9x13 metal pan with parchment, then coat it with the oil."
       ]
     ],
     [
@@ -164,15 +167,15 @@
       "Tonight: Refrigerate",
       [],
       [
-        "Cover tightly with oiled plastic wrap. Refrigerate up to 12 hours.",
-        "Stop here for the night."
+        "Leave it in the pan. Cover tightly with oiled plastic wrap.",
+        "Into the fridge at 5:30. Stop here for the night."
       ]
     ],
     [
       "Tomorrow: Warm up",
       [],
       [
-        "Leave it covered on the counter 1 to 3 hours, until puffy and jiggly.",
+        "Take it out at 6:30. Leave it covered on the counter until puffy and jiggly, 1 to 3 hours. If it's already very puffy, it needs less.",
         "For the last 30 minutes, heat the oven to 425°F with a rack in the middle."
       ]
     ],
@@ -223,6 +226,7 @@
     ]
   ],
   "notes": [
+    "With more time tonight: rest 30 min between folds, let the dough double (1 to 1.5 hours), and refrigerate up to 12 hours. That's the original method.",
     "Banana dough and overnight method adapted from H3art of the Home: h3artofthehome.com/2026/03/11/banana-bread-pull-apart-focaccia",
     "Filling, topping and glaze adapted from Alexandra Cooks. Letter fold from Lacey Ostermann (Lace Bakes)."
   ]
