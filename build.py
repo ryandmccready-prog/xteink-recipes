@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Turn recipes/*.json into EPUBs and rebuild opds.xml. Run: python3 build.py"""
 import json
+import re
 import zipfile
 from html import escape
 from pathlib import Path
@@ -13,6 +14,16 @@ XML = '<?xml version="1.0" encoding="utf-8"?>\n'
 
 def bullets(items):
     return "<ul>" + "".join(f"<li>{escape(i)}</li>" for i in items) + "</ul>" if items else ""
+
+
+def table(items):
+    """Ingredients as amount | name. Lines without a gram amount get 'as needed'."""
+    rows = []
+    for i in items:
+        m = re.match(r"([\d.]+ g) (.+)", i)
+        amount, name = m.groups() if m else ("as needed", i)
+        rows.append(f"<tr><td><b>{escape(amount)}</b> </td><td>{escape(name)}</td></tr>")
+    return "<table>" + "".join(rows) + "</table>"
 
 
 def section(title, items, note=""):
@@ -28,7 +39,7 @@ def pages(r):
     if r.get("plan"):
         out.append(("Timeline", section("Timeline", r["plan"], r.get("plan_note", ""))))
     out.append(("Ingredients", "<h2>Ingredients</h2>" + "".join(
-        (f"<h3>{escape(g)}</h3>" if g else "") + bullets(items) for g, items in r["ingredients"])))
+        (f"<h3>{escape(g)}</h3>" if g else "") + table(items) for g, items in r["ingredients"])))
     if r.get("gear"):
         out.append(("Gear", section("Gear", r["gear"])))
     for n, (name, items, text) in enumerate(r["steps"], 1):
