@@ -2,10 +2,31 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:xteink-recipes</id>
 <title>Recipes</title>
-<updated>2026-12-24T16:45:07Z</updated>
+<updated>2026-12-24T16:50:12Z</updated>
 <author><name>Recipes</name></author>
 <link rel="self" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+<title>Cincinnati Chili 1x</title>
+<id>urn:xteink-recipes:cincinnati-chili</id>
+<updated>2026-12-24T16:50:12Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/cincinnati-chili.epub" type="application/epub+zip"/>
+</entry>
+<entry>
+<title>Cincinnati Chili 1.5x</title>
+<id>urn:xteink-recipes:cincinnati-chili-1-5x</id>
+<updated>2026-12-24T16:50:12Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/cincinnati-chili-1-5x.epub" type="application/epub+zip"/>
+</entry>
+<entry>
+<title>Cincinnati Chili 2x</title>
+<id>urn:xteink-recipes:cincinnati-chili-2x</id>
+<updated>2026-12-24T16:50:12Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/cincinnati-chili-2x.epub" type="application/epub+zip"/>
+</entry>
 <entry>
 <title>One-Pot Beef Orzo</title>
 <id>urn:xteink-recipes:one-pot-beef-orzo</id>

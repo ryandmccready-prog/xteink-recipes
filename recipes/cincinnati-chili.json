@@ -1,0 +1,162 @@
+{
+  "title": "Cincinnati Chili",
+  "scales": [
+    1,
+    1.5,
+    2
+  ],
+  "added": "2026-12-24T16:50:12Z",
+  "source": "https://www.culinaryhill.com/cincinnati-chili/",
+  "source_name": "Culinary Hill",
+  "glance": [
+    "Serves {10}",
+    "Simmer: 20 to 25 min",
+    "Start to finish: about 50 min at 1x (estimate)"
+  ],
+  "heads_up": [
+    "The beef goes in raw, straight into the liquid. Don't brown it first, and don't drain the fat.",
+    "The chocolate and spices cook for only 30 seconds. Measure them, and have the liquids ready, before you turn on the heat.",
+    "Spaghetti and toppings are separate. Start the pasta water when the chili starts to simmer.",
+    "The original says 30 min total. That is tight once you count chopping and coming to a boil.",
+    "Bigger batches take longer to boil and thicken. Go by thickness, not the clock."
+  ],
+  "plan": [
+    "0:00 Chop and measure everything",
+    "0:10 Cook the onions",
+    "0:15 Spices, then liquids",
+    "0:17 Add the beef, bring to a boil",
+    "0:25 Simmer. Start the pasta water",
+    "0:50 Season and serve"
+  ],
+  "plan_note": "Estimated for a 1x batch.",
+  "gear": [
+    "Large pot, with room to stir",
+    "Pot for spaghetti"
+  ],
+  "ingredients": [
+    [
+      "Chili",
+      [
+        "14 g olive oil (1 Tbsp)",
+        "300 g onion, finely chopped (2 medium)",
+        "28 g unsweetened chocolate (1 oz)",
+        "3 g garlic cloves, minced (1)",
+        "16 g chili powder (2 Tbsp)",
+        "3 g dried oregano (1 Tbsp)",
+        "4 g ground cinnamon (1½ tsp)",
+        "1.5 g ground allspice (¾ tsp)",
+        "1 g ground cloves (½ tsp)",
+        "480 g chicken broth (2 cups)",
+        "454 g tomato sauce (16 oz)",
+        "30 g apple cider vinegar (2 Tbsp)",
+        "32 g tomato paste (2 Tbsp)",
+        "9 g brown sugar, packed (2 tsp)",
+        "11 g Worcestershire sauce (2 tsp)",
+        "907 g ground beef, 85/15 (2 lb)",
+        "6 g salt (1 tsp)",
+        "1 g black pepper (½ tsp)"
+      ]
+    ],
+    [
+      "To serve",
+      [
+        "Cooked spaghetti",
+        "Shredded cheese",
+        "Kidney beans",
+        "Chopped onion",
+        "Oyster crackers"
+      ]
+    ]
+  ],
+  "steps": [
+    [
+      "Cook the onions",
+      [
+        "14 g olive oil (1 Tbsp)",
+        "300 g onion, finely chopped (2 medium)"
+      ],
+      [
+        "Heat the oil in a large pot over medium-high. Cook the onions until soft, about 5 minutes."
+      ]
+    ],
+    [
+      "Bloom the spices",
+      [
+        "28 g unsweetened chocolate (1 oz)",
+        "3 g garlic cloves, minced (1)",
+        "16 g chili powder (2 Tbsp)",
+        "3 g dried oregano (1 Tbsp)",
+        "4 g ground cinnamon (1½ tsp)",
+        "1.5 g ground allspice (¾ tsp)",
+        "1 g ground cloves (½ tsp)"
+      ],
+      [
+        "Stir constantly until fragrant, about 30 seconds."
+      ]
+    ],
+    [
+      "Add the liquids",
+      [
+        "480 g chicken broth (2 cups)",
+        "454 g tomato sauce (16 oz)",
+        "30 g apple cider vinegar (2 Tbsp)",
+        "32 g tomato paste (2 Tbsp)",
+        "9 g brown sugar, packed (2 tsp)",
+        "11 g Worcestershire sauce (2 tsp)"
+      ],
+      [
+        "Stir until combined."
+      ]
+    ],
+    [
+      "Add the beef",
+      [
+        "907 g ground beef, 85/15 (2 lb)"
+      ],
+      [
+        "Add it raw and stir to break it up into fine crumbles.",
+        "Bring to a boil."
+      ]
+    ],
+    [
+      "Simmer",
+      [],
+      [
+        "Lower the heat and simmer 20 to 25 minutes, until thickened and the beef is cooked through.",
+        "Cook the spaghetti while you wait."
+      ]
+    ],
+    [
+      "Season",
+      [
+        "6 g salt (1 tsp)",
+        "1 g black pepper (½ tsp)"
+      ],
+      [
+        "Stir in, tasting as you go."
+      ]
+    ],
+    [
+      "Serve",
+      [
+        "Cooked spaghetti",
+        "Shredded cheese",
+        "Kidney beans",
+        "Chopped onion",
+        "Oyster crackers"
+      ],
+      [
+        "Spoon the chili over spaghetti.",
+        "3-way: add cheese.",
+        "4-way: cheese, plus onion or beans.",
+        "5-way: cheese, onion and beans."
+      ]
+    ]
+  ],
+  "notes": [
+    "Fridge: up to 4 days. Freeze in portions and thaw overnight in the fridge.",
+    "Slow cooker: cook the onions, chocolate, garlic and spices on the stove first. Move everything to the cooker for 3 to 4 hours on high or 6 to 8 hours on low.",
+    "Also good on hot dogs, as coneys.",
+    "Gram amounts are converted from the original cups and spoons. Onion weight is approximate."
+  ]
+}

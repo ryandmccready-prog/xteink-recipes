@@ -12,6 +12,56 @@ FEED = "application/atom+xml;profile=opds-catalog;kind=acquisition"
 XML = '<?xml version="1.0" encoding="utf-8"?>\n'
 
 
+FRACTIONS = {"⅛": 1/8, "¼": 1/4, "⅓": 1/3, "⅜": 3/8, "½": 1/2, "⅝": 5/8, "⅔": 2/3, "¾": 3/4, "⅞": 7/8}
+NUMBER = re.compile(r"(\d+(?:\.\d+)?)?([⅛¼⅓⅜½⅝⅔¾⅞])?")
+
+
+def times(text, x):
+    """Multiply every number in text, showing the nearest cooking fraction."""
+    def one(m):
+        if not m.group():
+            return ""
+        n = (float(m[1] or 0) + FRACTIONS.get(m[2], 0)) * x
+        whole = int(n + 1e-6)
+        part = min([("", 0), ("+", 1), *FRACTIONS.items()], key=lambda f: abs(f[1] - (n - whole)))[0]
+        if part == "+":
+            whole, part = whole + 1, ""
+        return (str(whole) if whole or not part else "") + part
+    return NUMBER.sub(one, text)
+
+
+def scale_item(item, x):
+    """Scale the leading grams and anything in parentheses."""
+    def grams(m):
+        n = float(m[1]) * x
+        n = int(n + 0.5) if n >= 10 else int(n * 2 + 0.5) / 2
+        return f"{n:g} g "
+    item = re.sub(r"^([\d.]+) g ", grams, item)
+    return re.sub(r"\(.*?\)", lambda m: times(m.group(), x), item)
+
+
+def scaled(r, x):
+    """Copy of a recipe at x times the size. Text in {braces} is scaled everywhere else."""
+    def walk(v):
+        if isinstance(v, str):
+            return re.sub(r"\{(.*?)\}", lambda m: times(m[1], x), v)
+        if isinstance(v, list):
+            return [walk(i) for i in v]
+        return {k: walk(i) for k, i in v.items()} if isinstance(v, dict) else v
+    out = walk(r)
+    out["title"] = f'{r["title"]} {x:g}x'
+    out["ingredients"] = [[g, [scale_item(i, x) for i in items]] for g, items in r["ingredients"]]
+    out["steps"] = [[n, [scale_item(i, x) for i in items], walk(t)] for n, items, t in r["steps"]]
+    return out
+
+
+def expand(slug, r):
+    """One entry per size in "scales". Recipes without it are left as they are."""
+    if not r.get("scales"):
+        return [(slug, r)]
+    return [(slug if x == 1 else f"{slug}-{x:g}x".replace(".", "-"), scaled(r, x)) for x in r["scales"]]
+
+
 def bullets(items):
     return "<ul>" + "".join(f"<li>{escape(i)}</li>" for i in items) + "</ul>" if items else ""
 
@@ -80,6 +130,7 @@ def write_epub(slug, r):
 def main():
     recipes = [(p.stem, json.loads(p.read_text("utf-8"))) for p in (ROOT / "recipes").glob("*.json")]
     recipes.sort(key=lambda x: x[1]["added"], reverse=True)
+    recipes = [e for slug, r in recipes for e in expand(slug, r)]
     out = [f'{XML}<feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">',
            "<id>urn:xteink-recipes</id>", "<title>Recipes</title>",
            f'<updated>{recipes[0][1]["added"]}</updated>', "<author><name>Recipes</name></author>",
@@ -92,7 +143,7 @@ def main():
                 f'<link rel="http://opds-spec.org/acquisition" href="{BASE}/{slug}.epub" type="application/epub+zip"/>',
                 "</entry>"]
     (ROOT / "opds.xml").write_text("\n".join(out + ["</feed>", ""]), "utf-8")
-    print(f"Built {len(recipes)} recipes")
+    print(f"Built {len(recipes)} files")
 
 
 if __name__ == "__main__":

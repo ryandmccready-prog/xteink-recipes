@@ -11,3 +11,5 @@ Format:
 - One step per screen, with that step's ingredients repeated as bullets
 - Grams always; spoon measures alongside tiny amounts
 - Storage notes and source at the end, in our own words
+
+Sizes: add `"scales": [1, 1.5, 2]` to a recipe to build one file per size. Grams and anything in parentheses in ingredient lines are multiplied. Elsewhere, wrap a number in braces to scale it, like `Serves {10}`.
