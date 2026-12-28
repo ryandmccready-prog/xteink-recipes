@@ -1,0 +1,70 @@
+{
+  "title": "Best Canned Beans (for Burritos)",
+  "added": "2026-12-28T00:28:03Z",
+  "glance": [
+    "Uses 3 cans of beans, one pot",
+    "Simmer: 30 min, uncovered",
+    "Start to finish: about 1 hr with chopping (estimate)"
+  ],
+  "heads_up": [
+    "Chop the onion and jalapeño, and drain the beans, before you turn on the heat. The seasoning only cooks for 2 minutes.",
+    "The seasoning goes into the fat first, before the onion. Stir often so it doesn't burn.",
+    "Only half the seasoning packet goes in.",
+    "The 30 minute simmer isn't hands-off. Stir now and then.",
+    "Using broth? 480 g replaces both the water and the bouillon cube."
+  ],
+  "plan": [
+    "0:00 Chop, drain and rinse",
+    "0:10 Bloom the seasoning",
+    "0:12 Cook the onion and jalapeño",
+    "0:22 Add beans, water and bouillon",
+    "0:27 Simmer uncovered",
+    "0:57 Mash, season and serve"
+  ],
+  "plan_note": "Chopping and coming to a simmer are estimates. The other times are from the original.",
+  "gear": [
+    "Dutch oven or heavy pot",
+    "Colander",
+    "Potato masher"
+  ],
+  "ingredients": [
+    ["", [
+      "27 g olive oil (2 Tbsp)",
+      "14 g butter (1 Tbsp)",
+      "14 g Street Taco Barbacoa seasoning (½ packet)",
+      "200 g yellow onion, chopped (1)",
+      "15 g jalapeño, seeded and diced (1)",
+      "500 g black beans, drained and rinsed (two 15 oz cans)",
+      "250 g pinto beans, drained and rinsed (one 15 oz can)",
+      "480 g water (2 cups)",
+      "11 g chicken bouillon (1 large cube)"
+    ]],
+    ["To taste", [
+      "Salt",
+      "Pepper"
+    ]]
+  ],
+  "steps": [
+    ["Heat the fat", ["27 g olive oil (2 Tbsp)", "14 g butter (1 Tbsp)"],
+      ["Warm in a heavy pot over medium until the butter melts."]],
+    ["Bloom the seasoning", ["14 g Street Taco Barbacoa seasoning (½ packet)"],
+      ["Cook about 2 minutes, stirring often."]],
+    ["Cook the onion and jalapeño", ["200 g yellow onion, chopped (1)", "15 g jalapeño, seeded and diced (1)"],
+      ["Cook 8 to 10 minutes, stirring now and then, until soft."]],
+    ["Add the beans", ["500 g black beans, drained and rinsed (two 15 oz cans)", "250 g pinto beans, drained and rinsed (one 15 oz can)"],
+      ["Stir to coat in the seasoning."]],
+    ["Add the liquid", ["480 g water (2 cups)", "11 g chicken bouillon (1 large cube)"],
+      ["Stir until the cube dissolves.", "Or use 480 g chicken broth in place of both."]],
+    ["Simmer", [],
+      ["Bring to a simmer, then turn the heat to low.", "Simmer uncovered for 30 minutes, stirring now and then."]],
+    ["Mash", [],
+      ["Mash some of the beans right in the pot until thick and creamy. Leave some whole for texture."]],
+    ["Season", ["Salt", "Pepper"],
+      ["Taste first, then add what it needs."]]
+  ],
+  "notes": [
+    "Any onion works.",
+    "Gram amounts are converted from the original cans, cups, spoons and counts. Beans, onion, jalapeño and seasoning are approximate. You don't need to weigh the cans.",
+    "Adapted from Thea on TikTok."
+  ]
+}
