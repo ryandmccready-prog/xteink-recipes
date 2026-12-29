@@ -1,0 +1,117 @@
+{
+  "title": "Coconut Gochujang Beef Rice Bowls",
+  "added": "2026-12-29T23:08:05Z",
+  "glance": [
+    "Three parts: cucumber salad, ground beef, coconut broth",
+    "One pan, plus a bowl and a pot for rice",
+    "Start to finish: about 45 min with chopping (estimate)"
+  ],
+  "heads_up": [
+    "Start the rice first. The original doesn't mention cooking it or say how much.",
+    "Make the cucumber salad before the beef. It needs at least 10 to 15 min to marinate, and longer is better.",
+    "Garlic, ginger, green onion, soy sauce, sesame oil and rice vinegar are each used more than once. Portion them by part before you turn on the heat.",
+    "In total: 8 garlic cloves and 2 inches of ginger.",
+    "The gochujang only cooks for 1 min. Have the broth ingredients measured and next to the stove.",
+    "Heat is adjustable: gochujang can go from 20 to 40 g, chili onion crunch from 15 to 30 g."
+  ],
+  "plan": [
+    "0:00 Start the rice, chop and measure",
+    "0:15 Mix the cucumber salad, let it marinate",
+    "0:20 Brown and season the beef",
+    "0:32 Cook the gochujang, add the broth",
+    "0:37 Simmer",
+    "0:42 Build the bowls"
+  ],
+  "plan_note": "The original only gives times for the gochujang and the marinade. The rest are estimates.",
+  "gear": [
+    "Large deep skillet",
+    "Pot or rice cooker",
+    "Mixing bowl",
+    "Fine grater",
+    "Whisk"
+  ],
+  "ingredients": [
+    ["Cucumber salad", [
+      "400 g Persian cucumbers, thinly sliced (4, or up to 6)",
+      "25 g green onions, sliced (¼ cup, or up to ½)",
+      "9 g garlic, grated (3 cloves)",
+      "54 g soy sauce (3 Tbsp)",
+      "27 g sesame oil (2 Tbsp)",
+      "30 g rice vinegar (2 Tbsp)",
+      "15 g chili onion crunch (1 Tbsp, or up to 2)",
+      "13 g sugar (1 Tbsp)"
+    ]],
+    ["Ground beef", [
+      "454 g ground beef (1 lb)",
+      "9 g garlic, minced (3 cloves)",
+      "10 g ginger, minced (1 inch)",
+      "12 g green onions, sliced (2 Tbsp)",
+      "12 g soy sauce (2 tsp)",
+      "21 g honey (1 Tbsp)",
+      "4.5 g sesame oil (1 tsp)",
+      "Salt",
+      "Pepper"
+    ]],
+    ["Coconut gochujang broth", [
+      "20 g gochujang (1 Tbsp, or up to 2)",
+      "6 g garlic, grated (2 cloves)",
+      "10 g ginger, grated (1 inch)",
+      "340 g unsweetened coconut milk (1½ cups)",
+      "240 g beef broth (1 cup)",
+      "4.5 g sesame oil (1 tsp)",
+      "12 g soy sauce (2 tsp)",
+      "5 g rice vinegar (1 tsp)"
+    ]],
+    ["To serve", [
+      "Cooked rice",
+      "Sesame seeds",
+      "Extra green onions, sliced"
+    ]]
+  ],
+  "steps": [
+    ["Start the rice", [],
+      ["Get your rice cooking now so it's ready when the broth is. Chop and measure everything else while it cooks."]],
+    ["Mix the salad dressing", [
+      "9 g garlic, grated (3 cloves)",
+      "54 g soy sauce (3 Tbsp)",
+      "27 g sesame oil (2 Tbsp)",
+      "30 g rice vinegar (2 Tbsp)",
+      "15 g chili onion crunch (1 Tbsp, or up to 2)",
+      "13 g sugar (1 Tbsp)"],
+      ["Stir in a mixing bowl until the sugar dissolves."]],
+    ["Add the cucumbers", [
+      "400 g Persian cucumbers, thinly sliced (4, or up to 6)",
+      "25 g green onions, sliced (¼ cup, or up to ½)"],
+      ["Toss to coat. Marinate at least 10 to 15 minutes while you cook."]],
+    ["Brown the beef", ["454 g ground beef (1 lb)", "Salt", "Pepper"],
+      ["Break it up in a large skillet as it cooks, and season it. It's ready when it's browned with no pink left."]],
+    ["Season the beef", [
+      "9 g garlic, minced (3 cloves)",
+      "10 g ginger, minced (1 inch)",
+      "12 g green onions, sliced (2 Tbsp)",
+      "12 g soy sauce (2 tsp)",
+      "21 g honey (1 Tbsp)",
+      "4.5 g sesame oil (1 tsp)"],
+      ["Stir in and cook until it smells fragrant.", "Move the beef to a plate. Keep the pan."]],
+    ["Cook the gochujang", ["20 g gochujang (1 Tbsp, or up to 2)"],
+      ["In the same pan, stir for 1 minute, until it caramelizes."]],
+    ["Build the broth", [
+      "6 g garlic, grated (2 cloves)",
+      "10 g ginger, grated (1 inch)",
+      "340 g unsweetened coconut milk (1½ cups)",
+      "240 g beef broth (1 cup)"],
+      ["Stir in the garlic and ginger first.", "Whisk in the coconut milk and beef broth until smooth."]],
+    ["Finish the broth", [
+      "4.5 g sesame oil (1 tsp)",
+      "12 g soy sauce (2 tsp)",
+      "5 g rice vinegar (1 tsp)"],
+      ["Stir in, then simmer for a few minutes."]],
+    ["Build the bowls", ["Cooked rice", "Sesame seeds", "Extra green onions, sliced"],
+      ["Rice first, then the beef. Ladle plenty of broth over the top.", "Finish with sesame seeds and green onions. Serve the cucumber salad on the side."]]
+  ],
+  "notes": [
+    "The original makes the salad last. It's moved up here so it can marinate while you cook.",
+    "Gram amounts are converted from the original cups, spoons and counts. Cucumber, garlic, ginger and green onion are approximate.",
+    "Adapted from Stevie Girl on TikTok."
+  ]
+}
