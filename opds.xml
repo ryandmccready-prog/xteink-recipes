@@ -2,10 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:opds="http://opds-spec.org/2010/catalog">
 <id>urn:xteink-recipes</id>
 <title>Recipes</title>
-<updated>2026-12-29T23:08:05Z</updated>
+<updated>2026-12-30T03:30:21Z</updated>
 <author><name>Recipes</name></author>
 <link rel="self" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
 <link rel="start" href="https://ryandmccready-prog.github.io/xteink-recipes/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+<entry>
+<title>Chili Oil Cheddar Scallion Focaccia</title>
+<id>urn:xteink-recipes:chili-oil-cheddar-scallion-focaccia</id>
+<updated>2026-12-30T03:30:21Z</updated>
+<author><name>Recipes</name></author>
+<link rel="http://opds-spec.org/acquisition" href="https://ryandmccready-prog.github.io/xteink-recipes/chili-oil-cheddar-scallion-focaccia.epub" type="application/epub+zip"/>
+</entry>
 <entry>
 <title>Coconut Gochujang Beef Rice Bowls</title>
 <id>urn:xteink-recipes:coconut-gochujang-beef-rice-bowls</id>
